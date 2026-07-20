@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Malkin ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f7f5f2;
+color:#222;
+overflow-x:hidden;
+}
+
+section{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+}
+
+.card{
+width:90%;
+max-width:800px;
+background:rgba(255,255,255,.75);
+backdrop-filter:blur(20px);
+border-radius:30px;
+padding:45px;
+box-shadow:0 20px 60px rgba(0,0,0,.12);
+animation:fade 1.4s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(60px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+font-family:'Great Vibes',cursive;
+font-size:65px;
+text-align:center;
+margin-bottom:20px;
+}
+
+#typing{
+font-size:20px;
+line-height:1.9;
+text-align:center;
+min-height:140px;
+}
+
+.next{
+margin-top:35px;
+display:inline-block;
+padding:14px 35px;
+background:#111;
+color:white;
+text-decoration:none;
+border-radius:40px;
+transition:.3s;
+}
+
+.next:hover{
+transform:scale(1.06);
+}
+
+</style>
+</head>
+
+<body>
+
+<section>
+
+<div class="card">
+
+<h1>For My Malkin 🤍</h1>
+
+<p id="typing"></p>
+
+<div style="text-align:center">
+
+<a href="#letter" class="next">
+Continue →
+</a>
+
+</div>
+
+</div>
+
+</section>
+<section id="letter">
+
+<div class="card">
+
+<h1>Dear Akirooo 🌸</h1>
+
+<p style="font-size:19px;line-height:2;text-align:center;">
+
+Hii Malkin... 🤍
+
+Pata nahi tum ye page kab dekh rahi ho...
+aur sach kahu to mujhe abhi tak ye bhi nahi pata ki tum kis baat se itna gussa ho.
+
+Shayad meri hi kami thi ki main samajh nahi paaya.
+
+Main ye page isliye nahi bana raha ki tum force feel karo...
+ya turant reply kar do...
+
+Bas isliye bana raha hu kyunki kuch baatein WhatsApp ke ek "Sorry" me nahi aa pati.
+
+Pichhle kuch din se ek ajeeb si feeling thi...
+
+Phone uthata tha...
+phir sochta tha message karu ya nahi...
+
+Har notification dekhkar lagta tha shayad tumhara hoga...
+
+Par har baar bas disappointment hi mila.
+
+Aur haan Malkin...
+
+Ek baat bolu...? 👉👈
+
+Gusse me bhi bahut pyari lagti ho...
+
+Lekin itni bhi nahi...
+ki Arshu ko 3–4 din tak ignore hi kar do. 🥹❤️
+
+Main perfect nahi hu...
+galtiyan hoti hain...
+aur agar meri wajah se tum hurt hui ho...
+
+To genuinely Sorry.
+
+</p>
+
+<div style="text-align:center;margin-top:40px;">
+
+<a href="#last" class="next">
+One Last Thing 🤍
+</a>
+
+</div>
+
+</div>
+
+</section>
+<section id="last">
+
+<div class="card" style="position: relative;">
+
+<h1>Will You Forgive Me? 🥺</h1>
+
+<p style="font-size:19px; line-height:2; text-align:center; margin-bottom: 30px;">
+Ab gussa thand kar do na please... <br>
+Kya aap apne Arshu ko maaf karogi, Malkin? ❤️
+</p>
+
+<div style="text-align:center; display: flex; justify-content: center; gap: 20px;">
+
+<button onclick="forgiven()" class="next" style="cursor: pointer; border: none; font-size: 16px; background: #2b9348;">
+Yes, I Forgive You ✨
+</button>
+
+<button id="noBtn" onmouseover="moveButton()" onclick="moveButton()" class="next" style="cursor: pointer; border: none; font-size: 16px; background: #e63946; position: relative;">
+No 😤
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+// Section 1 ke liye typing effect
+const text = "Malkin... Mujhe pata hai aap gussa ho, par ek baar meri baat sun lijiye please. Yeh page maine sirf aapke liye banaya hai... Scroll karke aage padhiye.";
+let index = 0;
+function typeEffect() {
+    if (index < text.length) {
+        document.getElementById("typing").innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, 50);
+    }
+}
+window.onload = typeEffect;
+
+// No button ko bhagane wala function
+function moveButton() {
+    const noBtn = document.getElementById('noBtn');
+    // Random position calculations
+    const x = Math.random() * (window.innerWidth - noBtn.offsetWidth - 50);
+    const y = Math.random() * (window.innerHeight - noBtn.offsetHeight - 50);
+    
+    noBtn.style.position = 'fixed';
+    noBtn.style.left = x + 'px';
+    noBtn.style.top = y + 'px';
+}
+
+// Yes button dabane par response
+function forgiven() {
+    alert("Yayyy! Thank you so much Malkin! ❤️ Aap duniya ki sabse best malkin ho! Jaldi se WhatsApp par aao ab! 🥰");
+}
+</script>
+
+</body>
+</html>
